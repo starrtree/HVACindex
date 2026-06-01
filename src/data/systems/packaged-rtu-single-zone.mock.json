@@ -1,0 +1,25 @@
+{
+  "id": "packaged-rtu-single-zone",
+  "name": "Small Retail RTU System",
+  "description": { "text": "Mock topology for a packaged rooftop unit serving a small commercial zone. Technical behavior is placeholder until source packets are approved.", "sourceIds": ["system-source-packet-needed"], "confidence": "low", "verificationStatus": "placeholder" },
+  "includedEquipmentIds": ["rtu"],
+  "connections": [
+    { "from": "return-grille", "to": "rtu", "label": "Return air placeholder" },
+    { "from": "rtu", "to": "supply-diffuser", "label": "Supply air placeholder" },
+    { "from": "thermostat", "to": "rtu", "label": "Call/control placeholder" }
+  ],
+  "sequenceSummary": { "text": "Placeholder sequence for future occupied, heating, cooling, ventilation, and economizer states.", "sourceIds": ["system-source-packet-needed"], "confidence": "unknown", "verificationStatus": "placeholder" },
+  "diagramNodes": [
+    { "id": "return-grille", "label": "Return Grille", "equipmentId": "return-grille", "x": 10, "y": 55 },
+    { "id": "rtu", "label": "RTU", "equipmentId": "rtu", "x": 45, "y": 20 },
+    { "id": "supply-diffuser", "label": "Diffusers", "equipmentId": "diffuser", "x": 82, "y": 55 },
+    { "id": "thermostat", "label": "Thermostat", "equipmentId": "thermostat", "x": 45, "y": 82 }
+  ],
+  "diagramEdges": [
+    { "from": "return-grille", "to": "rtu", "label": "RA" },
+    { "from": "rtu", "to": "supply-diffuser", "label": "SA" },
+    { "from": "thermostat", "to": "rtu", "label": "Control" }
+  ],
+  "simulationPlaceholder": { "text": "Future simulation: toggle zone load, outdoor-air condition, fan state, and filter status after verified sequences are imported.", "sourceIds": [], "confidence": "unknown", "verificationStatus": "placeholder" },
+  "sources": [{ "id": "system-source-packet-needed", "title": "System source packet required", "organization": "HVAC Equipment Library Source Vault", "url": "about:blank", "sourceType": "internal-note", "accessedDate": "2026-05-29", "notes": "Use approved equipment cards and system references before publishing." }]
+}

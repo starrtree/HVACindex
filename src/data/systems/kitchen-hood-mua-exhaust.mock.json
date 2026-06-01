@@ -1,0 +1,26 @@
+{
+  "id": "kitchen-hood-mua-exhaust",
+  "name": "Commercial Kitchen Hood + MUA + Exhaust",
+  "description": { "text": "Mock topology for kitchen exhaust, make-up air, and interlock relationships. Safety/code claims are intentionally paused until approved sources are attached.", "sourceIds": ["kitchen-source-packet-needed"], "confidence": "low", "verificationStatus": "placeholder" },
+  "includedEquipmentIds": [],
+  "connections": [
+    { "from": "hood", "to": "exhaust-fan", "label": "Exhaust airflow placeholder" },
+    { "from": "mua", "to": "hood", "label": "Make-up air placeholder" },
+    { "from": "fire-system", "to": "controls", "label": "Interlock placeholder" }
+  ],
+  "sequenceSummary": { "text": "Placeholder sequence for future hood, exhaust fan, make-up air, fire suppression, and controls interlock explanation.", "sourceIds": ["kitchen-source-packet-needed"], "confidence": "unknown", "verificationStatus": "placeholder" },
+  "diagramNodes": [
+    { "id": "hood", "label": "Type I Hood", "equipmentId": "kitchen-hood", "x": 18, "y": 40 },
+    { "id": "exhaust-fan", "label": "Exhaust Fan", "equipmentId": "exhaust-fan", "x": 78, "y": 18 },
+    { "id": "mua", "label": "MUA", "equipmentId": "mua", "x": 78, "y": 65 },
+    { "id": "fire-system", "label": "Fire System", "equipmentId": "fire-system", "x": 18, "y": 78 },
+    { "id": "controls", "label": "Controls", "equipmentId": "controls", "x": 50, "y": 78 }
+  ],
+  "diagramEdges": [
+    { "from": "hood", "to": "exhaust-fan", "label": "Exhaust" },
+    { "from": "mua", "to": "hood", "label": "Make-up air" },
+    { "from": "fire-system", "to": "controls", "label": "Interlock" }
+  ],
+  "simulationPlaceholder": { "text": "Future simulation: illustrate exhaust demand, replacement air, fan status, and safety interlocks only after code/manufacturer sources are approved.", "sourceIds": [], "confidence": "unknown", "verificationStatus": "placeholder" },
+  "sources": [{ "id": "kitchen-source-packet-needed", "title": "Kitchen system source packet required", "organization": "HVAC Equipment Library Source Vault", "url": "about:blank", "sourceType": "internal-note", "accessedDate": "2026-05-29", "notes": "Use NFPA/code anchors and manufacturer hood/fan/MUA/fire-system documentation before publishing." }]
+}

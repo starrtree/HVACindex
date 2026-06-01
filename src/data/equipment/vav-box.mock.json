@@ -1,0 +1,35 @@
+{
+  "id": "vav-box",
+  "name": "Variable Air Volume Box",
+  "acronyms": ["VAV", "VAV Box", "Terminal Unit"],
+  "category": "Air Distribution and Terminals",
+  "purpose": { "text": "Placeholder: terminal device card for zone airflow control awaiting verified sources.", "sourceIds": ["vav-source-packet-needed"], "confidence": "low", "verificationStatus": "needs verification" },
+  "whereInstalled": { "text": "Placeholder: commonly represented above ceilings or near served zones, but final wording needs manufacturer and design references.", "sourceIds": ["vav-source-packet-needed"], "confidence": "low", "verificationStatus": "needs verification" },
+  "whatItLooksLike": { "description": { "text": "Placeholder visual description awaiting submittal diagrams and licensed images.", "sourceIds": [], "confidence": "unknown", "verificationStatus": "placeholder" }, "imageSources": [] },
+  "inputs": [
+    { "text": "Primary supply air", "sourceIds": [], "confidence": "unknown", "verificationStatus": "placeholder" },
+    { "text": "Control signal", "sourceIds": [], "confidence": "unknown", "verificationStatus": "placeholder" },
+    { "text": "Reheat medium placeholder where applicable", "sourceIds": [], "confidence": "unknown", "verificationStatus": "placeholder" }
+  ],
+  "outputs": [{ "text": "Zone supply air", "sourceIds": [], "confidence": "unknown", "verificationStatus": "placeholder" }],
+  "connectedEquipment": { "upstream": ["AHU", "Supply duct main"], "downstream": ["Zone ductwork", "Diffusers"], "controls": ["Room sensor", "Damper actuator", "Terminal controller"], "utilities": ["Control power", "Hot water or electric reheat placeholder"] },
+  "operatingSequence": {
+    "cooling": { "text": "Placeholder: VAV damper and airflow behavior must be verified against selected source sequences.", "sourceIds": ["vav-source-packet-needed"], "confidence": "unknown", "verificationStatus": "placeholder" },
+    "heating": { "text": "Placeholder: reheat behavior requires a verified controls and safety source packet.", "sourceIds": ["vav-source-packet-needed"], "confidence": "unknown", "verificationStatus": "placeholder" },
+    "faults": { "text": "Placeholder fault examples awaiting commissioning/control references.", "sourceIds": ["vav-source-packet-needed"], "confidence": "unknown", "verificationStatus": "placeholder" }
+  },
+  "commonApplications": [{ "text": "Central AHU + VAV zoning mock system bundle", "sourceIds": [], "confidence": "unknown", "verificationStatus": "placeholder" }],
+  "sizingTerms": [
+    { "text": "Minimum and maximum airflow placeholders", "sourceIds": [], "confidence": "unknown", "verificationStatus": "placeholder" },
+    { "text": "Inlet size placeholder", "sourceIds": [], "confidence": "unknown", "verificationStatus": "placeholder" }
+  ],
+  "performanceTerms": [{ "text": "Airflow accuracy and pressure drop placeholders", "sourceIds": [], "confidence": "unknown", "verificationStatus": "placeholder" }],
+  "maintenanceConcerns": [{ "text": "Damper operation, actuator calibration, and reheat checks need source-backed wording.", "sourceIds": [], "confidence": "unknown", "verificationStatus": "needs verification" }],
+  "safetyCodeConcerns": [{ "text": "Reheat, access, and control safety concerns require approved references.", "sourceIds": [], "confidence": "unknown", "verificationStatus": "needs verification" }],
+  "beginnerExplanation": { "text": "Placeholder beginner copy: this will explain how a zone receives more or less air after sources are attached.", "sourceIds": [], "confidence": "unknown", "verificationStatus": "placeholder" },
+  "intermediateExplanation": { "text": "Placeholder technician/designer copy awaiting source packet extraction.", "sourceIds": [], "confidence": "unknown", "verificationStatus": "placeholder" },
+  "advancedExplanation": { "text": "Advanced airflow reset, zone logic, and reheat claims must be source-linked before publication.", "sourceIds": ["vav-source-packet-needed"], "confidence": "unknown", "verificationStatus": "needs verification" },
+  "simulationIdeas": [{ "text": "Animate zone demand, damper position, airflow setpoint, and reheat state after controls sources are approved.", "sourceIds": [], "confidence": "unknown", "verificationStatus": "placeholder" }],
+  "systemExamples": ["ahu-vav-reheat"],
+  "sources": [{ "id": "vav-source-packet-needed", "title": "VAV source packet required", "organization": "HVAC Equipment Library Source Vault", "url": "about:blank", "sourceType": "internal-note", "accessedDate": "2026-05-29", "notes": "Replace with terminal-unit submittals/IOMs, controls sequences, and approved standards references before publication." }]
+}
