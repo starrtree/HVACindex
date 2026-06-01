@@ -1,0 +1,25 @@
+{
+  "id": "ahu-vav-reheat",
+  "name": "School AHU + VAV System",
+  "description": { "text": "Mock topology for a central air handler feeding VAV terminal units. Technical behavior is placeholder until sequence and equipment sources are approved.", "sourceIds": ["system-source-packet-needed"], "confidence": "low", "verificationStatus": "placeholder" },
+  "includedEquipmentIds": ["ahu", "vav-box"],
+  "connections": [
+    { "from": "ahu", "to": "vav-1", "label": "Supply air placeholder" },
+    { "from": "vav-1", "to": "zone", "label": "Zone supply placeholder" },
+    { "from": "room-sensor", "to": "vav-1", "label": "Zone feedback placeholder" }
+  ],
+  "sequenceSummary": { "text": "Placeholder sequence for future discharge-air control, duct static reset, terminal airflow, and reheat states.", "sourceIds": ["system-source-packet-needed"], "confidence": "unknown", "verificationStatus": "placeholder" },
+  "diagramNodes": [
+    { "id": "ahu", "label": "AHU", "equipmentId": "ahu", "x": 12, "y": 30 },
+    { "id": "vav-1", "label": "VAV Box", "equipmentId": "vav-box", "x": 50, "y": 30 },
+    { "id": "zone", "label": "Classroom Zone", "equipmentId": "zone", "x": 84, "y": 30 },
+    { "id": "room-sensor", "label": "Room Sensor", "equipmentId": "sensor", "x": 50, "y": 76 }
+  ],
+  "diagramEdges": [
+    { "from": "ahu", "to": "vav-1", "label": "SA" },
+    { "from": "vav-1", "to": "zone", "label": "Zone air" },
+    { "from": "room-sensor", "to": "vav-1", "label": "Feedback" }
+  ],
+  "simulationPlaceholder": { "text": "Future simulation: adjust zone temperature, occupancy, duct static pressure, and reheat state after verified controls sources are imported.", "sourceIds": [], "confidence": "unknown", "verificationStatus": "placeholder" },
+  "sources": [{ "id": "system-source-packet-needed", "title": "System source packet required", "organization": "HVAC Equipment Library Source Vault", "url": "about:blank", "sourceType": "internal-note", "accessedDate": "2026-05-29", "notes": "Use approved AHU, VAV, and controls references before publishing." }]
+}

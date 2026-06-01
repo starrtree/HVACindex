@@ -1,0 +1,99 @@
+{
+  "id": "rtu",
+  "name": "Rooftop Unit",
+  "acronyms": ["RTU", "Packaged Unit"],
+  "category": "Airside Equipment",
+  "purpose": {
+    "text": "Placeholder: a packaged outdoor unit that can combine supply fan, filtration, cooling, heating, and ventilation functions for one or more zones.",
+    "sourceIds": ["rtu-source-packet-needed"],
+    "confidence": "low",
+    "verificationStatus": "needs verification"
+  },
+  "whereInstalled": {
+    "text": "Placeholder: usually shown as roof-mounted in commercial examples, with final placement dependent on project design and manufacturer instructions.",
+    "sourceIds": ["rtu-source-packet-needed"],
+    "confidence": "low",
+    "verificationStatus": "needs verification"
+  },
+  "whatItLooksLike": {
+    "description": {
+      "text": "Placeholder visual description awaiting verified manufacturer images or openly licensed field photos.",
+      "sourceIds": [],
+      "confidence": "unknown",
+      "verificationStatus": "placeholder"
+    },
+    "imageSources": []
+  },
+  "inputs": [
+    { "text": "Outdoor air", "sourceIds": [], "confidence": "unknown", "verificationStatus": "placeholder" },
+    { "text": "Return air", "sourceIds": [], "confidence": "unknown", "verificationStatus": "placeholder" },
+    { "text": "Electrical power", "sourceIds": [], "confidence": "unknown", "verificationStatus": "placeholder" }
+  ],
+  "outputs": [
+    { "text": "Conditioned supply air", "sourceIds": [], "confidence": "unknown", "verificationStatus": "placeholder" },
+    { "text": "Condensate", "sourceIds": [], "confidence": "unknown", "verificationStatus": "placeholder" }
+  ],
+  "connectedEquipment": {
+    "upstream": ["Return grille", "Outdoor air intake"],
+    "downstream": ["Supply ductwork", "Diffusers"],
+    "controls": ["Thermostat", "Economizer controller", "BAS integration placeholder"],
+    "utilities": ["Electrical service", "Gas service placeholder where applicable", "Condensate drain"]
+  },
+  "operatingSequence": {
+    "cooling": { "text": "Placeholder sequence pending approved RTU controls source packet.", "sourceIds": ["rtu-source-packet-needed"], "confidence": "unknown", "verificationStatus": "placeholder" },
+    "heating": { "text": "Placeholder sequence pending approved RTU controls source packet.", "sourceIds": ["rtu-source-packet-needed"], "confidence": "unknown", "verificationStatus": "placeholder" },
+    "ventilation": { "text": "Placeholder sequence pending ventilation and economizer source review.", "sourceIds": ["rtu-source-packet-needed"], "confidence": "unknown", "verificationStatus": "placeholder" },
+    "economizer": { "text": "Placeholder: add only after verifying a project-appropriate economizer reference sequence.", "sourceIds": ["rtu-source-packet-needed"], "confidence": "unknown", "verificationStatus": "placeholder" },
+    "faults": { "text": "Placeholder fault examples awaiting manufacturer IOM and controls references.", "sourceIds": ["rtu-source-packet-needed"], "confidence": "unknown", "verificationStatus": "placeholder" }
+  },
+  "commonApplications": [
+    { "text": "Small retail system bundle mock example", "sourceIds": [], "confidence": "unknown", "verificationStatus": "placeholder" }
+  ],
+  "sizingTerms": [
+    { "text": "CFM", "sourceIds": [], "confidence": "unknown", "verificationStatus": "placeholder" },
+    { "text": "Tons", "sourceIds": [], "confidence": "unknown", "verificationStatus": "placeholder" },
+    { "text": "External static pressure", "sourceIds": [], "confidence": "unknown", "verificationStatus": "placeholder" }
+  ],
+  "performanceTerms": [
+    { "text": "IEER/EER placeholder", "sourceIds": [], "confidence": "unknown", "verificationStatus": "placeholder" }
+  ],
+  "maintenanceConcerns": [
+    { "text": "Filter access and replacement interval placeholder", "sourceIds": [], "confidence": "unknown", "verificationStatus": "placeholder" }
+  ],
+  "safetyCodeConcerns": [
+    { "text": "Roof access, electrical disconnect, gas combustion, and condensate handling placeholders require source review.", "sourceIds": [], "confidence": "unknown", "verificationStatus": "needs verification" }
+  ],
+  "beginnerExplanation": {
+    "text": "Think of this as a placeholder card for a roof-mounted machine that will later be explained with verified sources.",
+    "sourceIds": [],
+    "confidence": "unknown",
+    "verificationStatus": "placeholder"
+  },
+  "intermediateExplanation": {
+    "text": "Intermediate RTU details are intentionally paused until source packets are imported.",
+    "sourceIds": [],
+    "confidence": "unknown",
+    "verificationStatus": "placeholder"
+  },
+  "advancedExplanation": {
+    "text": "Advanced RTU sequences, sizing, and performance claims must be tied to approved standards, certification references, and manufacturer documentation.",
+    "sourceIds": ["rtu-source-packet-needed"],
+    "confidence": "unknown",
+    "verificationStatus": "needs verification"
+  },
+  "simulationIdeas": [
+    { "text": "Toggle occupied/unoccupied, cooling, heating, economizer, and dirty-filter states after sequence sources are approved.", "sourceIds": [], "confidence": "unknown", "verificationStatus": "placeholder" }
+  ],
+  "systemExamples": ["packaged-rtu-single-zone"],
+  "sources": [
+    {
+      "id": "rtu-source-packet-needed",
+      "title": "RTU source packet required",
+      "organization": "HVAC Equipment Library Source Vault",
+      "url": "about:blank",
+      "sourceType": "internal-note",
+      "accessedDate": "2026-05-29",
+      "notes": "Replace this placeholder with ASHRAE/AHRI/DOE-NREL/manufacturer IOM/submittal/control sources before publication."
+    }
+  ]
+}

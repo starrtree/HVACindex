@@ -1,0 +1,40 @@
+{
+  "id": "ahu",
+  "name": "Air Handling Unit",
+  "acronyms": ["AHU", "Air Handler"],
+  "category": "Airside Equipment",
+  "purpose": { "text": "Placeholder: central air-moving and conditioning equipment card awaiting a verified AHU source packet.", "sourceIds": ["ahu-source-packet-needed"], "confidence": "low", "verificationStatus": "needs verification" },
+  "whereInstalled": { "text": "Placeholder: mechanical room, roof, or other project-specific location depending on design and equipment type.", "sourceIds": ["ahu-source-packet-needed"], "confidence": "low", "verificationStatus": "needs verification" },
+  "whatItLooksLike": { "description": { "text": "Placeholder visual description awaiting licensed images and diagrams.", "sourceIds": [], "confidence": "unknown", "verificationStatus": "placeholder" }, "imageSources": [] },
+  "inputs": [
+    { "text": "Mixed or outdoor air", "sourceIds": [], "confidence": "unknown", "verificationStatus": "placeholder" },
+    { "text": "Heating or cooling medium placeholder", "sourceIds": [], "confidence": "unknown", "verificationStatus": "placeholder" },
+    { "text": "Electrical power", "sourceIds": [], "confidence": "unknown", "verificationStatus": "placeholder" }
+  ],
+  "outputs": [
+    { "text": "Conditioned supply air", "sourceIds": [], "confidence": "unknown", "verificationStatus": "placeholder" },
+    { "text": "Condensate where applicable", "sourceIds": [], "confidence": "unknown", "verificationStatus": "placeholder" }
+  ],
+  "connectedEquipment": { "upstream": ["Outdoor air intake", "Return air path"], "downstream": ["Supply duct mains", "VAV boxes"], "controls": ["BAS controller", "Temperature sensors", "Pressure sensors"], "utilities": ["Electrical service", "Hydronic piping placeholder", "Condensate drain"] },
+  "operatingSequence": {
+    "cooling": { "text": "Placeholder sequence pending ASHRAE/Guideline/manufacturer verification.", "sourceIds": ["ahu-source-packet-needed"], "confidence": "unknown", "verificationStatus": "placeholder" },
+    "heating": { "text": "Placeholder sequence pending ASHRAE/Guideline/manufacturer verification.", "sourceIds": ["ahu-source-packet-needed"], "confidence": "unknown", "verificationStatus": "placeholder" },
+    "ventilation": { "text": "Placeholder sequence pending ventilation source review.", "sourceIds": ["ahu-source-packet-needed"], "confidence": "unknown", "verificationStatus": "placeholder" },
+    "faults": { "text": "Placeholder fault examples awaiting commissioning/control references.", "sourceIds": ["ahu-source-packet-needed"], "confidence": "unknown", "verificationStatus": "placeholder" }
+  },
+  "commonApplications": [{ "text": "School AHU + VAV mock system bundle", "sourceIds": [], "confidence": "unknown", "verificationStatus": "placeholder" }],
+  "sizingTerms": [
+    { "text": "CFM", "sourceIds": [], "confidence": "unknown", "verificationStatus": "placeholder" },
+    { "text": "Static pressure", "sourceIds": [], "confidence": "unknown", "verificationStatus": "placeholder" },
+    { "text": "Coil capacity placeholder", "sourceIds": [], "confidence": "unknown", "verificationStatus": "placeholder" }
+  ],
+  "performanceTerms": [{ "text": "Fan power and coil performance placeholders", "sourceIds": [], "confidence": "unknown", "verificationStatus": "placeholder" }],
+  "maintenanceConcerns": [{ "text": "Filters, belts or direct-drive service, coil cleaning, drain pans, and access clearances need source-backed wording.", "sourceIds": [], "confidence": "unknown", "verificationStatus": "needs verification" }],
+  "safetyCodeConcerns": [{ "text": "Electrical, access, freeze protection, and ventilation/code concerns require approved references.", "sourceIds": [], "confidence": "unknown", "verificationStatus": "needs verification" }],
+  "beginnerExplanation": { "text": "Placeholder beginner copy: this card will explain what an air handler does after vetted sources are attached.", "sourceIds": [], "confidence": "unknown", "verificationStatus": "placeholder" },
+  "intermediateExplanation": { "text": "Placeholder technician/designer copy awaiting source packet extraction.", "sourceIds": [], "confidence": "unknown", "verificationStatus": "placeholder" },
+  "advancedExplanation": { "text": "Advanced AHU control and sizing claims must be source-linked before publication.", "sourceIds": ["ahu-source-packet-needed"], "confidence": "unknown", "verificationStatus": "needs verification" },
+  "simulationIdeas": [{ "text": "Show mixed air, coil valve position, fan speed, discharge-air temperature, and VAV static pressure interactions after sequence verification.", "sourceIds": [], "confidence": "unknown", "verificationStatus": "placeholder" }],
+  "systemExamples": ["ahu-vav-reheat"],
+  "sources": [{ "id": "ahu-source-packet-needed", "title": "AHU source packet required", "organization": "HVAC Equipment Library Source Vault", "url": "about:blank", "sourceType": "internal-note", "accessedDate": "2026-05-29", "notes": "Replace with standards, Guideline 36/OpenBuildingControl where applicable, manufacturer IOM/submittal, and image rights records." }]
+}
